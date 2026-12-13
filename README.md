@@ -6,6 +6,9 @@
 | **Cost** | free |
 | **You need** | Your Ubuntu environment (WSL or OrbStack machine) with sudo |
 
+> [!TIP]
+> **Read this the day before:** [`before.pdf`](before.pdf) is one page with the problem, the steps, the key ideas and the traps of this lab. It takes five minutes.
+
 ## How this lab works
 
 1. **Fork** this repository to your own GitHub account (button at the top right).
@@ -28,7 +31,7 @@
 
 ## 🎬 The situation
 
-<p align="center"><img src="assets/gifs/situation.gif?v=596acc52" width="300" alt="Before and after: two accounts of people who left can still log in, then they are locked and their keys removed"></p>
+<p align="center"><img src="assets/gifs/situation.gif?v=9450e94b" width="300" alt="Before and after: two accounts of people who left can still log in, then they are locked and their keys removed"></p>
 
 Maya, Clippy's lead developer, leaves today at 17:30, and an auditor is on site for the yearly access review. The CTO wants Maya locked out without breaking anything; the auditor wants evidence. The lab has two acts: in **Act 1** you only look and collect evidence; in **Act 2** you fix things with scripts, and you also onboard Tomas, the new hire.
 
